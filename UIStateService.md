@@ -30,7 +30,7 @@ Hide a Canvas and try to display the previous Canvas in the stack, if there is o
 
 # Example
 Here's how to:
-`public class ManagedUIExample : ManagedUI
+public class ManagedUIExample : ManagedUI
 {
     public Canvas ExampleCanvas;
 
@@ -49,4 +49,4 @@ Here's how to:
         HideCanvas(ExampleCanvas);
     }
 
-}`
+}
