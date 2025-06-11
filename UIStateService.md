@@ -26,3 +26,23 @@ Hide a Canvas and try to display the previous Canvas in the stack, if there is o
 `HideCanvas(myCanvas);`
 
 ## Example
+public class ManagedUIExample : ManagedUI 
+{
+    public Canvas ExampleCanvas;
+
+    void Awake()
+    {
+        RegisterManagedUI(ExampleCanvas, true);
+    }
+
+    public void ShowExampleCanvas()
+    {
+        ShowCanvas(ExampleCanvas, DisplayMethod.HideAllAndShowMe, true);
+    }
+
+    public void HideExampleCanvas()
+    {
+        HideCanvas(ExampleCanvas);
+    }
+
+}
